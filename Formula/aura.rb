@@ -5,23 +5,23 @@ class Aura < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mezmo/aura/releases/download/v0.3.0/aura-darwin-arm64"
-      sha256 "52d77ff58454dac75ae19dc1934b39b0a63dd15fbff32115d23a53eb5e6be190"
+      url "https://github.com/mezmo/aura/releases/download/v0.3.1/aura-darwin-arm64"
+      sha256 "6008b4376fe1fa76a8e7da0e100cadc44af19e4348421b81931ea0e3baa9bb50"
     end
     on_intel do
-      url "https://github.com/mezmo/aura/releases/download/v0.3.0/aura-darwin-amd64"
-      sha256 "941bea0036d65298939fedfd5fae884208475c7b10afb6a39e5c04eb2ec4135b"
+      url "https://github.com/mezmo/aura/releases/download/v0.3.1/aura-darwin-amd64"
+      sha256 "c14abccea0d58046b00a0dc66580cc71c6311926558234cbf7be22fed8257029"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mezmo/aura/releases/download/v0.3.0/aura-linux-arm64"
-      sha256 "1b44ab418b17cfe51a8047aa453a5f5b6d401f1c9feabcf84261429c60fe4f36"
+      url "https://github.com/mezmo/aura/releases/download/v0.3.1/aura-linux-arm64"
+      sha256 "eafa94dcd10d61668a4802fe3a93f50cda14f5d461c1769a32b39ec0d0a912b9"
     end
     on_intel do
-      url "https://github.com/mezmo/aura/releases/download/v0.3.0/aura-linux-amd64"
-      sha256 "b89cf78c338132d0008d811b537d0a0db57b9ae4074766d73b02e5be403e2eed"
+      url "https://github.com/mezmo/aura/releases/download/v0.3.1/aura-linux-amd64"
+      sha256 "c224bc7073724894f09062128fd00e977510294d0c2a94e81366efffe04f1ba5"
     end
   end
 
