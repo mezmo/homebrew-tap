@@ -13,7 +13,8 @@ export HOMEBREW_GITHUB_API_TOKEN="${GITHUB_TOKEN:-}"
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
-load_brew() {
+load_brew()
+{
   command -v brew >/dev/null 2>&1 && return 0
   local p brew_env
   for p in /opt/homebrew/bin/brew /usr/local/bin/brew /home/linuxbrew/.linuxbrew/bin/brew
@@ -46,7 +47,8 @@ BACKUP_DIR="${TAP_DIR}.backup.$$"
 WORK_DIR=""
 INSTALLED=()
 
-cleanup() {
+cleanup()
+{
   # Uninstall anything we installed (a failed test block would otherwise leave
   # it behind) while the tap symlink still resolves the formula names.
   for name in "${INSTALLED[@]:-}"
